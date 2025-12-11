@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI - Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main">
+        <div class="header">
+            <h3> BMI Calculator </h3>
+        </div>
+        <div class="containor">
+            <div class="gender">
+                <div class="male">
+                    <div class="content">
+                        <img src="assets/male-3-512.png" alt="male">
+                    </div>
+                    <p>Male</p>
+                </div>
+                <div class="female">
+                    <div class="content">
+                        <img src="assets/female-3-512.png" alt="female">
+                    </div>
+                    <p>Female</p>
+                </div>
+            </div>
+            <div class="height">
+                <div class="hight-text">
+                    <p>Height</p>
+                </div>
+                <input type="number" class="inp-height" name="height" placeholder="123">
+                <label for="height">cm</label>
+            </div>
+            <div class="calc">
+                <div class="weight">
+                    <div class="hight-text">
+                        <p>Weight</p>
+                    </div>
+                    <input type="number" class="inp-weight" name="weight" placeholder="56" maxlength="2">
+                    <label for="weight">kg</label>
+                    <div class="change">
+                        <img class="decrement" src="assets/icons8-minus-64.png" alt="minus">
+                        <img class="increment" src="assets/76484b56-a495-43df-b84d-fa624181169e_removalai_preview.png" alt="minus">
+                    </div>
+                </div>
+                <div class="age">
+                    <div class="age-text">
+                        <p>Age</p>
+                    </div>
+                    <input type="number" name="age" class="inp-age" placeholder="16" maxlength="2">
+                    <label for="age">yrs</label>
+                    <div class="change">
+                        <img class="decrement" src="assets/icons8-minus-64.png" alt="add">
+                        <img class="increment" src="assets/76484b56-a495-43df-b84d-fa624181169e_removalai_preview.png" alt="add">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <button class="calculate-btn">Calculate </button>
+        </div>
+    </div>
+    <div class="result" style="display: none;">
+        <div class="res-main">
+            <div class="header">
+                <h3> BMI Calculator </h3>
+            </div>
+            <div class="result-h"><h1>Your Result</h1></div>
+            <div class="result-sec">
+                <div class="res-text">
+                        <p style="letter-spacing: 2px; font-size: 20px;"></p>
+                        <h1></h1>
+                    <p class="result-state"></p>
+                </div>
+            </div>
+            <div class="footer">
+                <button class="re-calculate-btn">Re-calculate</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
